@@ -16,7 +16,9 @@ function Header() {
         <Link to='/'>Home </Link>
         <Link to='/Projects'>Projects </Link>
         <Link to='/Shenanigans'>3d Shenanigans </Link>
-        <Link to='/Resume'>Resume </Link>
+        <a href={"/public/resume.pdf"} target="_blank" rel="noopener noreferrer">
+          Resume
+        </a>
       </div>
     </div>
   )
