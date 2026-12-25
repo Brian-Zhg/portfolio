@@ -21,6 +21,7 @@ const projects = [
         demo: "https://gone-phishing.happybay-733dee2c.northcentralus.azurecontainerapps.io/urlChecker",
         technologyies: ["typescript", "css", "docker", "javascript"],
         image: ["/projects/gone-phishing/gp-email.jpg", "/projects/gone-phishing/gp-landing.jpg"],
+        cover: "/projects/gone-phishing/gp-landing.jpg"
     },
     {
         id: "e-paper-calendar",
@@ -32,6 +33,7 @@ const projects = [
         demo: "",
         technologyies: ["c", "c++"],
         image: [],
+        cover: ""
     },
     {
         id: "locked-in",
@@ -42,7 +44,8 @@ const projects = [
         github: "https://github.com/Brian-Zhg/TimeLens",
         demo: "https://chromewebstore.google.com/detail/lockedin-%E2%80%94-website-blocke/lkncbmllphbkdjkgbjgfcajcfbnmmlle?hl=en",
         technologyies: ["javascript", "html", "css"],
-        image: ["/projects/LockedInlockedin-blocked.jpg", "/projects/LockedInlockedin-mode.jpg", "/projects/LockedInlockedin-start.jpg"],
+        image: ["/projects/LockedIn/lockedin-blocked.jpg", "/projects/LockedIn/lockedin-mode.jpg", "/projects/LockedIn/lockedin-start.jpg"],
+        cover: "/projects/LockedIn/lockedin-start.jpg",
     },
     {
         id: "web-prod-1",
@@ -53,7 +56,8 @@ const projects = [
         github: "https://github.com/Brian-Zhg/project-1",
         demo: "https://brian-zhg.github.io/project-1/",
         technologyies: ["javascript", "html", "css"],
-        image: ["projects/webprod-1/stf-start", "projects/webprod-1/stf-win", "projects/webprod-1/stf-car"],
+        image: ["projects/webprod-1/stf-start.jpg", "projects/webprod-1/stf-win.jpg", "projects/webprod-1/stf-car.jpg"],
+        cover: "projects/webprod-1/stf-win.jpg"
     },
     {
         id: "web-prod-3",
@@ -64,7 +68,8 @@ const projects = [
         github: "https://github.com/Brian-Zhg/final-project",
         demo: "https://final-project-alpha-navy.vercel.app/",
         technologyies: ["css","javascript","handlebars"],
-        image: ["projects/webprod-3/qts-start"],
+        image: ["projects/webprod-3/qts-start.jpg"],
+        cover: "projects/webprod-3/qts-start.jpg" 
     },
 
 ];
