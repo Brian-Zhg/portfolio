@@ -2,7 +2,7 @@ import projects from "../data/Projects.js"
 import './projects.css'
 import { Pagination, Navigation } from 'swiper/modules';
 import { useState, useRef } from 'react';
-import { Css, C, CPlusplus, Python, Javascript, Html5, Handlebars, Mongodb, Docker, Typescript,  } from "@dev.icons/react";
+import { Css, C, CPlusplus, Python, Javascript, Html5, Handlebars, Mongodb, Docker, Typescript, } from "@dev.icons/react";
 
 import { Swiper, SwiperSlide } from 'swiper/react';
 
@@ -15,9 +15,9 @@ import 'swiper/css/scrollbar';
 const techIcons = {
   "Typescript": Typescript,
   "Python": Python,
-  "Css" : Css,
+  "Css": Css,
   "C": C,
-  "CPlusplus" : CPlusplus,
+  "CPlusplus": CPlusplus,
   "Javascript": Javascript,
   "Html5": Html5,
   "Handlebars": Handlebars,
@@ -90,17 +90,29 @@ function Projects() {
           loop={true}
           allowTouchMove={false}
         >
+          {/* add the slide link back  */}
           {projects.map((slide, index) => (
             <SwiperSlide key={index}>
-              <div className="title">
-                <h1>{slide.title}</h1>
-                <p>{slide.description}</p>
-                <Icons languages={slide.technologies} />
+              <div className="projects">
+                <div className="title">
+                  <h1>{slide.title}</h1>
+                  <h2>{slide.description}</h2>
+                  <Icons languages={slide.technologies} />
+                  {slide.link && (
+                    <a
+                      className="view-more"
+                      href={slide.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      View more
+                    </a>
+                  )}
+                </div>
+                {slide.cover !== "" && (
+                  <img src={slide.cover} alt={slide.title} />
+                )}
               </div>
-              {slide.cover !== "" && (
-                <img src={slide.cover} alt={slide.title} />
-              )}
-
             </SwiperSlide>
 
           ))}
