@@ -7,11 +7,13 @@ import { Link } from "react-router-dom";
 
 
 //header with links
-function Header() {
+export function Header() {
   return (
     <div className='header'>
-      <h1>Brian Zhang</h1>
-      <h2>Upcoming Software Engineer</h2>
+      <div className='name'>
+        <h1>Brian Zhang</h1>
+        <h2>Upcoming Software Engineer</h2>
+      </div>
       <div id='links'>
         <Link to='/'>Home </Link>
         <Link to='/Projects'>Projects </Link>
@@ -22,7 +24,6 @@ function Header() {
       </div>
     </div>
   )
-
 }
 
 //text and image for about me 
@@ -78,7 +79,10 @@ function Home() {
   return (
     <>
       <Header />
-      <AboutMe />
+      <div className='divider'>
+        <AboutMe />
+      </div>
+
     </>
   )
 }

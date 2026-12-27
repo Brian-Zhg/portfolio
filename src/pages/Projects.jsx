@@ -6,6 +6,7 @@ import { Css, C, CPlusplus, Python, Javascript, Html5, Handlebars, Mongodb, Dock
 import { Link } from "react-router-dom";
 
 import { Swiper, SwiperSlide } from 'swiper/react';
+import { Header } from "./Home.jsx";
 
 // Import Swiper styles
 import 'swiper/css';
@@ -25,6 +26,7 @@ const techIcons = {
   "Mongodb": Mongodb,
   "Docker": Docker
 };
+
 
 function ProjectNav({ projects, activeProject, setActiveProject, swiperRef }) {
   return (
@@ -67,7 +69,7 @@ function Projects() {
   const [activeProject, setActiveProject] = useState(0);
   return (
     <>
-
+      <Header />
       <main>
         <div className="total">
                 <ProjectNav
