@@ -40,7 +40,7 @@ const projects = [
     {
         id: "locked-in",
         title: "LockedIn",
-        description: "Blocking websites for when you need to lock in",
+        description: "A productivity tool designed to help you stay focused by blocking distracting websites, minimizing interruptions, and creating a distraction-free environment when you need to lock in and get work done.",
         overview: "LockedIn is a Chrome extension designed to help you eliminate distractions and stay focused while working. By blocking distracting websites, it helps you build better habits, maintain productivity, and dedicate your time to what matters most. Whether you're studying, working on a project, or preparing for an important deadline, LockedIn helps you stay on track when it's time to lock in.",
         motivation: "I noticed that I was spending too much time doomscrolling on my phone, so I downloaded an app to help limit my screen time. However, I soon realized that I was simply shifting those distractions to my computer instead. That got me thinking: while there are plenty of tools to limit phone usage, I wanted to create something that addressed distractions on the desktop. That's what inspired me to build LockedIn: a Chrome extension designed to help people eliminate distractions and focus on what matters when it's time to lock in.",
         github: "https://github.com/Brian-Zhg/TimeLens",

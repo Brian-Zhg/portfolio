@@ -1,8 +1,9 @@
 import projects from "../data/Projects.js"
 import './projects.css'
-import { Pagination, Navigation } from 'swiper/modules';
+import { Navigation } from 'swiper/modules';
 import { useState, useRef } from 'react';
 import { Css, C, CPlusplus, Python, Javascript, Html5, Handlebars, Mongodb, Docker, Typescript, } from "@dev.icons/react";
+import { Link } from "react-router-dom";
 
 import { Swiper, SwiperSlide } from 'swiper/react';
 
@@ -66,13 +67,15 @@ function Projects() {
   const [activeProject, setActiveProject] = useState(0);
   return (
     <>
-      <ProjectNav
-        projects={projects}
-        activeProject={activeProject}
-        setActiveProject={setActiveProject}
-        swiperRef={swiperRef}
-      />
+
       <main>
+        <div className="total">
+                <ProjectNav
+                  projects={projects}
+                  activeProject={activeProject}
+                  setActiveProject={setActiveProject}
+                  swiperRef={swiperRef}
+                />
         <Swiper
           onSwiper={(swiper) => {
             swiperRef.current = swiper;
@@ -93,30 +96,26 @@ function Projects() {
           {/* add the slide link back  */}
           {projects.map((slide, index) => (
             <SwiperSlide key={index}>
-              <div className="projects">
+              
+                <div className="projects">
                 <div className="title">
-                  <h1>{slide.title}</h1>
-                  <h2>{slide.description}</h2>
+                  <h1 >{slide.title}</h1>
+                  <h2 className="theTitle">{slide.description}</h2>
                   <Icons languages={slide.technologies} />
-                  {slide.link && (
-                    <a
-                      className="view-more"
-                      href={slide.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      View more
-                    </a>
-                  )}
+                  <Link to={`/projects/${slide.id}`} className="view-more">
+                    View Project
+                  </Link>
                 </div>
                 {slide.cover !== "" && (
                   <img src={slide.cover} alt={slide.title} />
                 )}
-              </div>
+                </div>
+              
             </SwiperSlide>
 
           ))}
         </Swiper>
+        </div>
       </main >
     </>
   );
