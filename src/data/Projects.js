@@ -46,7 +46,7 @@ const projects = [
         github: "https://github.com/Brian-Zhg/TimeLens",
         demo: "https://chromewebstore.google.com/detail/lockedin-%E2%80%94-website-blocke/lkncbmllphbkdjkgbjgfcajcfbnmmlle?hl=en",
         technologies: ["Javascript", "Html5", "Css"],
-        image: ["/projects/LockedIn/lockedin-blocked.jpg", "/projects/LockedIn/lockedin-mode.jpg", "/projects/LockedIn/lockedin-start.jpg"],
+        image: ["/projects/LockedIn/lockedin-mode.jpg", "/projects/LockedIn/lockedin-blocked.jpg",  "/projects/LockedIn/lockedin-start.jpg"],
         cover: "/projects/LockedIn/lockedin-start.jpg",
     },
     {
@@ -58,8 +58,8 @@ const projects = [
         github: "https://github.com/Brian-Zhg/project-1",
         demo: "https://brian-zhg.github.io/project-1/",
         technologies: ["Javascript", "Html5", "Css"],
-        image: ["projects/webprod-1/stf-start.jpg", "projects/webprod-1/stf-win.jpg", "projects/webprod-1/stf-car.jpg"],
-        cover: "projects/webprod-1/stf-win.jpg"
+        image: ["/projects/webprod-1/stf-start.jpg", "/projects/webprod-1/stf-car.jpg", "/projects/webprod-1/stf-win.jpg"],
+        cover: "/projects/webprod-1/stf-win.jpg"
     },
     {
         id: "web-prod-3",
@@ -70,8 +70,8 @@ const projects = [
         github: "https://github.com/Brian-Zhg/final-project",
         demo: "https://final-project-alpha-navy.vercel.app/",
         technologies: ["Css","Javascript","Handlebars","Mongodb"],
-        image: ["projects/webprod-3/qts-start.jpg"],
-        cover: "projects/webprod-3/qts-start.jpg" 
+        image: ["/projects/webprod-3/qts-start.jpg"],
+        cover: "/projects/webprod-3/qts-start.jpg" 
     },
 
 ];

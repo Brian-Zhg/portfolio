@@ -46,35 +46,39 @@ function ProjectSpecs() {
     return (
         <>
             <Header />
-            <div className="projectOverview">
-                <ImageSlider images={project.image} />
+            <div className='total'>
+                <div className="projectOverview">
+                    <div className='image'>
+                        <ImageSlider images={project.image} />
+                        <div className="links">
+                            <a className='sites' href={project.github}>GitHub</a>
+                            {project.demo !== "" && (
+                                <>
+                                    <a> | </a>
+                                    <a className='sites' href={project.demo}>Live Demo</a>
+                                </>
+                            )}
+                        </div>
+                    </div>
+                    <div className="text">
+                        <h1 className="projectTitle">{project.title}</h1>
 
-                <div className="text">
-                    <h1 className="projectTitle">{project.title}</h1>
+                        <section className="projectSection">
+                            <h2>About the Project</h2>
+                            <p>{project.overview}</p>
+                        </section>
 
-                    <section className="projectSection">
-                        <h2>About the Project</h2>
-                        <p>{project.overview}</p>
-                    </section>
+                        <section className="projectSection">
+                            <h2>Motivation</h2>
+                            <p>{project.motivation}</p>
+                        </section>
 
-                    <section className="projectSection">
-                        <h2>Motivation</h2>
-                        <p>{project.motivation}</p>
-                    </section>
+                        <section className="projectSection">
+                            <h2>Tech Stack</h2>
+                            <Icons languages={project.technologies} size={64} />
+                        </section>
 
-                    <section className="projectSection">
-                        <h2>Tech Stack</h2>
-                        <Icons languages={project.technologies} size={64} />
-                    </section>
 
-                    <div className="links">
-                        <a className='sites' href={project.github}>GitHub</a>
-                        {project.demo !== "" && (
-                            <>
-                            <a> | </a>
-                            <a className='sites' href={project.demo}>Live Demo</a>
-                            </>
-                        )}
                     </div>
                 </div>
             </div>

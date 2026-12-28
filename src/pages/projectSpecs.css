@@ -1,9 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+
 .projectOverview {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 60px;
-
+     
     width: 90vw;
     max-width: 1500px;
     margin: 60px auto;
@@ -11,11 +14,16 @@
 
 /* Image slider */
 .projectOverview .swiper {
-    width: 50%;
+    width: 100%;
     max-width: 800px;
     flex-shrink: 0;
     height: 450px;
     margin: 0;
+}
+
+.image{
+    display: flex;
+    flex-direction: column;
 }
 
 /* Text container */
@@ -27,15 +35,16 @@
 
 /* Main project title */
 .projectTitle {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Montserrat', serif;
     font-size: 42px;
     text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 20px;
 }
 
 /* Individual sections */
 .projectSection {
     margin-bottom: 32px;
+    margin-top: 32px;
 }
 
 /* Section headings */
@@ -62,7 +71,7 @@
     display: flex;
     justify-content: center;
     gap: 40px;
-    margin-top: 40px;
+    margin-top: 20px;
     padding: 0;
 }
 
@@ -89,3 +98,10 @@
     transform: translateY(-3px);
 }
 
+.total{
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(229, 233, 229);
+  height: 80vh;
+  z-index: 2;
+}
