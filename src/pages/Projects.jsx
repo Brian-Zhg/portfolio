@@ -2,7 +2,7 @@ import projects from "../data/Projects.js"
 import './projects.css'
 import { Navigation } from 'swiper/modules';
 import { useState, useRef } from 'react';
-import { Css, C, CPlusplus, Python, Javascript, Html5, Handlebars, Mongodb, Docker, Typescript, } from "@dev.icons/react";
+import { Css, C, CPlusplus, Python, Javascript, Html5, Handlebars, Mongodb, Docker, Typescript, Prisma, GoogleCalendar } from "@dev.icons/react";
 import { Link } from "react-router-dom";
 
 import { Swiper, SwiperSlide } from 'swiper/react';
@@ -19,12 +19,14 @@ const techIcons = {
   "Python": Python,
   "Css": Css,
   "C": C,
-  "CPlusplus": CPlusplus,
+  "C++": CPlusplus,
   "Javascript": Javascript,
   "Html5": Html5,
   "Handlebars": Handlebars,
   "Mongodb": Mongodb,
-  "Docker": Docker
+  "Docker": Docker,
+  "Prisma" : Prisma,
+  "Google Calendar": GoogleCalendar,
 };
 
 
@@ -47,7 +49,7 @@ function ProjectNav({ projects, activeProject, setActiveProject, swiperRef }) {
   );
 }
 
-function Icons({ languages }) {
+export function Icons({ languages, size }) {
   return (
     <div className="icons">
       {languages.map((language) => {
@@ -55,7 +57,7 @@ function Icons({ languages }) {
 
         return Icon ? (
           <span className="icon-wrapper" key={language}>
-            <Icon className="icon" size={64} />
+            <Icon className="icon" size={size} />
             <span className="tooltip">{language}</span>
           </span>
         ) : null;
@@ -103,7 +105,7 @@ function Projects() {
                 <div className="title">
                   <h1 >{slide.title}</h1>
                   <h2 className="theTitle">{slide.description}</h2>
-                  <Icons languages={slide.technologies} />
+                  <Icons languages={slide.technologies} size = {64} />
                   <Link to={`/projects/${slide.id}`} className="view-more">
                     View Project
                   </Link>

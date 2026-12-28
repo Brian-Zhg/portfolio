@@ -1,11 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
 
 body {
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
   min-height: 100vh;
-
   overflow: hidden;
   user-select: none;
 
@@ -52,10 +49,11 @@ p {
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
-  width: 50vw;
+  width: 70vw;
   /* top | right | bottom | left */
   margin: 20px auto 40px auto;
   gap: 60px;
+  border-bottom: #ddd8d8 solid 1px ;
 }
 
 .name {
@@ -63,6 +61,7 @@ p {
   flex-direction: column;
   align-items: flex-start;
   flex-shrink: 0;
+  margin-bottom: 10px;
 }
 
 #links {
@@ -71,6 +70,7 @@ p {
   bottom: 20px;
   right: 20px;
   gap: 20px;
+  z-index: 102;
 }
 
 #links a {
@@ -140,5 +140,4 @@ p {
   width: 100%;
   align-items: center;
   justify-content: center;
-  z-index: -100;
 }

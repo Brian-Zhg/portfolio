@@ -21,7 +21,7 @@ const projects = [
         motivation: "When first coming up with this project idea, we did some research regarding the severity of phishing scams and realized how much of a problem it is in today's day and age, costing over 250 million dollars in the USA and billions world-wide. So we decided to create something that could help mitigate the number of potential victims.",
         github: "https://github.com/Phish-Killer/gone-phishing",
         demo: "https://gone-phishing.happybay-733dee2c.northcentralus.azurecontainerapps.io/urlChecker",
-        technologies: ["Typescript", "Css", "Docker", "Javascript"],
+        technologies: ["Typescript", "Css", "Docker", "Javascript", "Prisma"],
         image: ["/projects/gone-phishing/gp-email.jpg", "/projects/gone-phishing/gp-landing.jpg"],
         cover: "/projects/gone-phishing/gp-landing.jpg"
     },
@@ -33,7 +33,7 @@ const projects = [
         motivation: "I wanted a simple way for people to know whether I was busy in my room before walking in and interrupting me. To solve this, I built a door-mounted e-paper display that shows my upcoming Google Calendar events and availability at a glance. This allows others to see when I'm occupied without having to knock or interrupt, while giving me a practical way to communicate my schedule. What started as a small personal convenience turned into an interesting project combining hardware, software, and API integration.",
         github: "https://github.com/Brian-Zhg/E-Paper-Project/tree/main",
         demo: "",
-        technologies: ["C", "CPlusplus"],
+        technologies: ["C", "C++", "Google Calendar", ],
         image: [],
         cover: ""
     },
