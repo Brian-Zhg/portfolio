@@ -1,26 +1,58 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
 
-h1{
-    font-family: 'Montserrat';
-}
-
-.thingCard{
+.thingCard {
     display: flex;
-    flex-direction: row;
-
+    gap: 1.25rem;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 1.25rem;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
 }
 
-.thingCard .image{
+.thingCard h1{
+    font-size: 30px;
+}
+
+.thingCard .image {
     width: 10vw;
     height: 20vh;
 }
 
-.thing{
+.thing {
     width: 60px;
     height: 60px;
+    transition: transform 0.2s ease;
 }
 
-.shenanigansBody{
-    height: 100vh;
+.thing:hover{
+    transform: translateY(-5px);
+}
+
+
+.shenanigansBody {
     overflow-y: auto;
+    width: 70vw;
+    margin: 0 auto;
+}
+
+.shenanigansBody h1{
+    font-family: 'Montserrat';
+}
+
+.items {
+    height: calc(100vh - 300px);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.75rem;
+}
+
+#subheader{
+    width: 70vw;
+    margin: 0 auto;
+}
+
+.textArea{
+    display: flex;
+    flex-direction: column;
 }
