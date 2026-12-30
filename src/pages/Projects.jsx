@@ -14,6 +14,7 @@ import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import 'swiper/css/scrollbar';
 
+//devicon connections 
 const techIcons = {
   "Typescript": Typescript,
   "Python": Python,
@@ -29,7 +30,7 @@ const techIcons = {
   "Google Calendar": GoogleCalendar,
 };
 
-
+// Navigation bar on top of slides
 function ProjectNav({ projects, activeProject, setActiveProject, swiperRef }) {
   return (
     <nav className="project-nav">

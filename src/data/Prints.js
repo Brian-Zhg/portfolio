@@ -11,7 +11,7 @@ export const gridfinity = [
         title: "Nail Clipper Bin",
         thinglink: "https://www.thingiverse.com/thing:7462055",
         productlinks: "",
-        image: "/shenanigans/gridfinity/nailclip.jpeg",
+        image: "/shenanigans/gridfinity/nailclipper.jpeg",
     },
     {
         id: "speaker-holder",
@@ -25,7 +25,7 @@ export const gridfinity = [
         title: "Deodorant Bin",
         thinglink: "https://www.thingiverse.com/thing:7461869",
         productlinks: "",
-        image: [],
+        image: "/shenanigans/gridfinity/with deodorant.jpeg",
     },
     {
         id: "ear-wax",

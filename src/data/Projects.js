@@ -70,8 +70,8 @@ const projects = [
         github: "https://github.com/Brian-Zhg/final-project",
         demo: "https://final-project-alpha-navy.vercel.app/",
         technologies: ["Css","Javascript","Handlebars","Mongodb"],
-        image: ["/projects/webprod-3/qts-start.jpg"],
-        cover: "/projects/webprod-3/qts-start.jpg" 
+        image: ["/projects/webprod-3/qts-start.jpg", "/projects/webprod-3/quotesnobg.png"],
+        cover: "/projects/webprod-3/quotesnobg.png" 
     },
 
 ];
