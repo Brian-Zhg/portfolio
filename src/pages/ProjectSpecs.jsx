@@ -4,7 +4,7 @@ import { Icons } from './Projects.jsx';
 import { useParams } from "react-router-dom";
 import projects from "../data/Projects.js";
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Header } from "./Home.jsx";
+import { Header, SocialMedia } from "./Home.jsx";
 import { Navigation, Pagination } from 'swiper/modules';
 
 // Import Swiper styles
@@ -77,10 +77,11 @@ function ProjectSpecs() {
                             <h2>Tech Stack</h2>
                             <Icons languages={project.technologies} size={64} />
                         </section>
-
-
                     </div>
                 </div>
+            </div>
+            <div className="footer">
+                <SocialMedia />
             </div>
         </>
     );

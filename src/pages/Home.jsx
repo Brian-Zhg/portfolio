@@ -50,7 +50,7 @@ function AboutMe() {
 }
 
 //Social media buttons at the bottom of about me 
-function SocialMedia() {
+export function SocialMedia() {
   return (
     <div className="socialMedia">
       <a href="https://github.com/Brian-Zhg" target="_blank" rel="noreferrer">

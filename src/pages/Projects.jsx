@@ -6,7 +6,7 @@ import { Css, C, CPlusplus, Python, Javascript, Html5, Handlebars, Mongodb, Dock
 import { Link } from "react-router-dom";
 
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Header } from "./Home.jsx";
+import { Header, SocialMedia } from "./Home.jsx";
 
 // Import Swiper styles
 import 'swiper/css';
@@ -26,7 +26,7 @@ const techIcons = {
   "Handlebars": Handlebars,
   "Mongodb": Mongodb,
   "Docker": Docker,
-  "Prisma" : Prisma,
+  "Prisma": Prisma,
   "Google Calendar": GoogleCalendar,
 };
 
@@ -75,53 +75,56 @@ function Projects() {
       <Header />
       <main>
         <div className="total">
-                <ProjectNav
-                  projects={projects}
-                  activeProject={activeProject}
-                  setActiveProject={setActiveProject}
-                  swiperRef={swiperRef}
-                />
-        <Swiper
-          onSwiper={(swiper) => {
-            swiperRef.current = swiper;
-          }}
-          onSlideChange={(swiper) => {
-            setActiveProject(swiper.realIndex);
-          }}
-          modules={[Navigation]}
-          navigation
-          initialSlide={0}
-          centeredSlides={false}
-          slidesPerView="auto"
-          speed={800}
-          slideToClickedSlide
-          loop={true}
-          allowTouchMove={false}
-        >
-          {/* add the slide link back  */}
-          {projects.map((slide, index) => (
-            <SwiperSlide key={index}>
-              
-                <div className="projects">
-                <div className="title">
-                  <h1 >{slide.title}</h1>
-                  <h2 className="theTitle">{slide.description}</h2>
-                  <Icons languages={slide.technologies} size = {64} />
-                  <Link to={`/projects/${slide.id}`} className="view-more">
-                    View Project
-                  </Link>
-                </div>
-                {slide.cover !== "" && (
-                  <img src={slide.cover} alt={slide.title} />
-                )}
-                </div>
-              
-            </SwiperSlide>
+          <ProjectNav
+            projects={projects}
+            activeProject={activeProject}
+            setActiveProject={setActiveProject}
+            swiperRef={swiperRef}
+          />
+          <Swiper
+            onSwiper={(swiper) => {
+              swiperRef.current = swiper;
+            }}
+            onSlideChange={(swiper) => {
+              setActiveProject(swiper.realIndex);
+            }}
+            modules={[Navigation]}
+            navigation
+            initialSlide={0}
+            centeredSlides={false}
+            slidesPerView="auto"
+            speed={800}
+            slideToClickedSlide
+            loop={true}
+            allowTouchMove={false}
+          >
+            {/* add the slide link back  */}
+            {projects.map((slide, index) => (
+              <SwiperSlide key={index}>
 
-          ))}
-        </Swiper>
+                <div className="projects">
+                  <div className="title">
+                    <h1 >{slide.title}</h1>
+                    <h2 className="theTitle">{slide.description}</h2>
+                    <Icons languages={slide.technologies} size={64} />
+                    <Link to={`/projects/${slide.id}`} className="view-more">
+                      View Project
+                    </Link>
+                  </div>
+                  {slide.cover !== "" && (
+                    <img src={slide.cover} alt={slide.title} />
+                  )}
+                </div>
+
+              </SwiperSlide>
+
+            ))}
+          </Swiper>
         </div>
       </main >
+      <div className="footer">
+        <SocialMedia />
+      </div>
     </>
   );
 }

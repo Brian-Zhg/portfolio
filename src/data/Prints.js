@@ -11,7 +11,7 @@ export const gridfinity = [
         title: "Nail Clipper Bin",
         thinglink: "https://www.thingiverse.com/thing:7462055",
         productlinks: "",
-        description:"Snug fit container for my nail clippers",
+        description: "A snug bin that keeps my nail clippers from getting lost in the drawer.",
         image: "/shenanigans/gridfinity/nailclipper.jpeg",
     },
     {
@@ -19,7 +19,7 @@ export const gridfinity = [
         title: "Bose Speaker Bin",
         thinglink: "https://www.thingiverse.com/thing:7462946",
         productlinks: "",
-        description:"Bluetooth speakers for when I workout",
+        description: "A fitted home for the Bose speaker I bring to workouts.",
         image: "/shenanigans/gridfinity/with speaker.jpeg",
     },
     {
@@ -27,7 +27,7 @@ export const gridfinity = [
         title: "Deodorant Bin",
         thinglink: "https://www.thingiverse.com/thing:7461869",
         productlinks: "",
-        description:"2 Deodorants for when the first one runs out",
+        description: "Holds two deodorants, so a backup is ready when the first runs out.",
         image: "/shenanigans/gridfinity/with deodorant.jpeg",
     },
     {
@@ -35,7 +35,7 @@ export const gridfinity = [
         title: "Ear Cleaner Bin",
         thinglink: "https://www.thingiverse.com/thing:7462050",
         productlinks: "",
-        description:"Ear cleaner with camera to get every crevice",
+        description: "A slim bin for my camera-equipped ear cleaner and its accessories.",
         image: "/shenanigans/gridfinity/earwax.jpeg",
     },
     {
@@ -43,14 +43,14 @@ export const gridfinity = [
         title: "Callus Remover Bin",
         thinglink: "https://www.thingiverse.com/thing:7462049",
         productlinks: "",
-        description:"To get rid of the pesky calluses",
+        description: "Keeps my callus remover, spare head and blades together in one place.",
         image: "/shenanigans/gridfinity/callusremover.jpeg",
     },
     {
         id: "vacuum",
         title: "Vacuum bin",
         thinglink: "https://www.thingiverse.com/thing:7462052",
-        description:"Vacuum for when space matters",        
+        description: "A compact bin for a compact vacuum, for when space matters.",        
         image: "/shenanigans/gridfinity/vacuum.jpeg",
     },
     {
@@ -58,7 +58,7 @@ export const gridfinity = [
         title: "Lotion Bin",
         thinglink: "https://www.thingiverse.com/thing:7462051",
         productlinks: "",
-        description:"For the dry seasons, when the air steals every last drop of moisture from your hands.",
+        description: "Keeps lotion within reach for dry winter days.",
         image: "/shenanigans/gridfinity/lotion.jpeg",
     },
 ];

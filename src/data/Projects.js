@@ -34,8 +34,8 @@ const projects = [
         github: "https://github.com/Brian-Zhg/E-Paper-Project/tree/main",
         demo: "",
         technologies: ["C", "C++", "Google Calendar", ],
-        image: [],
-        cover: ""
+        image: ["/projects/e-paper/epaper.png"],
+        cover: "/projects/e-paper/epaper.png"
     },
     {
         id: "locked-in",

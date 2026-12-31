@@ -1,8 +1,17 @@
-import { Header } from "./Home.jsx";
+import { Header, SocialMedia } from "./Home.jsx";
 import { gridfinity, gadgets } from "../data/Prints.js";
 import './shenanigans.css'
+import { useEffect } from "react";
 
 function Shenanigans() {
+    useEffect(() => {
+        const previous = document.body.style.overflowY;
+        document.body.style.overflowY = "auto";
+
+        return () => {
+            document.body.style.overflowY = previous;
+        };
+    }, []);
     return (
         <>
             <Header />
@@ -21,14 +30,15 @@ function Shenanigans() {
                                     <h1>{slide.title}</h1>
                                     <p>{slide.description}</p>
                                     <a href={slide.thinglink}>
-                                        <img className="thing" src="thingverse.png" ></img>
+                                        <button className="thing-link">Get files on Thingiverse</button>
                                     </a>
                                 </div>
                             </div>
-
-
                         </>
                     ))}
+                    <div className="footer">
+                        <SocialMedia />
+                    </div>
                 </div>
             </div>
         </>
