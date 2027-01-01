@@ -48,7 +48,7 @@ export const gridfinity = [
     },
     {
         id: "vacuum",
-        title: "Vacuum bin",
+        title: "Vacuum Bin",
         thinglink: "https://www.thingiverse.com/thing:7462052",
         description: "A compact bin for a compact vacuum, for when space matters.",        
         image: "/shenanigans/gridfinity/vacuum.jpeg",

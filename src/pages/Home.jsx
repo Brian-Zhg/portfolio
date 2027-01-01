@@ -12,7 +12,7 @@ export function Header() {
     <div className='header'>
       <div className='name'>
         <h1>Brian Zhang</h1>
-        <h2>Upcoming Software Engineer</h2>
+        <h2>Aspiring Software Engineer</h2>
       </div>
       <div id='links'>
         <Link to='/'>Home </Link>
@@ -32,7 +32,7 @@ function AboutMe() {
     <div className='aboutMe'>
       <div className='profile'>
         <img src={temp} alt='headshot' />
-        <SocialMedia />
+          <SocialMedia />
       </div>
       <p>Hello ! <br />
         I'm currently a student at Hunter College studying CS and based in Brooklyn <br /><br />

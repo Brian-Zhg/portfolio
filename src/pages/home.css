@@ -116,14 +116,19 @@ p {
   margin-right: 3vw;
 }
 
+.profile .socialMedia svg{
+  font-size: 28px;
+}
+
 /* Social media buttons  */
+
 .socialMedia {
   display: flex;
   gap: 20px;
 }
 
 .socialMedia svg {
-  font-size: 28px;
+  font-size: 60px;
   color: #000000;
   transition: 0.2s;
 }

@@ -2,6 +2,7 @@
 
 .thingCard {
     display: flex;
+    flex-direction: column;
     gap: 1.25rem;
     background: #ffffff;
     border: 1px solid #e2e8f0;
@@ -15,8 +16,9 @@
 }
 
 .thingCard .image {
-    width: 40%;
+    width: 60%;
     max-width: 280px;
+    margin: auto;
     aspect-ratio: 1;
     object-fit: contain;
     flex-shrink: 0;
@@ -66,13 +68,14 @@
 .items {
     height: calc(100vh - 300px);
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 1.75rem;
 }
 
 #subheader{
     width: 70vw;
     margin: 0 auto;
+    margin-bottom: 32px;
 }
 
 .textArea{
